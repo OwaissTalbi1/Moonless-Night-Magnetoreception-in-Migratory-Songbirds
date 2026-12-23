@@ -1,0 +1,5 @@
+__pycache__/
+.ipynb_checkpoints/
+rerun/
+data/raw/41586_2021_3618_MOESM3_ESM*.xlsx
+figures/
